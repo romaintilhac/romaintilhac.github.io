@@ -14,7 +14,7 @@ image: trinity.jpg
   </a>
 </div>
 
-My scientific productions include 23 peer-review articles and > 30 contributions to international conferences. I am also a frequent reviewer for high-rank journals such as Geology, Journal of Petrology, Earth-Science Reviews, CMP, Chemical Geology, Scientific Reports.
+My scientific productions include 24 peer-review articles and > 30 contributions to international conferences. I am also a frequent reviewer for high-rank journals such as Geology, Journal of Petrology, Earth-Science Reviews, CMP, Chemical Geology, Scientific Reports.
 
 <nav class="index">
   <ul>
@@ -31,13 +31,18 @@ My scientific productions include 23 peer-review articles and > 30 contributions
 
 ### Under review
 
-25. König, S., Varas-Reus, M.I., **Tilhac, R.**, Garrido, C. J. Selenium isotope constraints on sediment–oceanic crust interaction during slab deserpentinization. *Science Advances*.
+26. Matsuyama, K., Harigane, Y., **Tilhac, R.**, Ildefonse, B., Michibayashi, K. Heterogeneous melt depletion and reactive melt transport
+in the Horoman peridotite complex, Japan. *Journal of Petrology*.
 
-24. Mikrut, J., Matusiak-Małek, M., Puziewicz, J., Aulbach, S., Ntaflos, T., Grégoire, M., Johansson, L., Kukuła, A., Buczko, D., **Tilhac, R.** Complex evolution of lithospheric mantle beneath the southern margin of the East European Craton evidenced by heterogeneous peridotitic xenoliths from Scania, S Sweden. *Contributions to Mineralogy and Petrology*.
+25. Mikrut, J., Matusiak-Małek, M., Puziewicz, J., Aulbach, S., Ntaflos, T., Grégoire, M., Johansson, L., Kukuła, A., Buczko, D., **Tilhac, R.** Complex evolution of lithospheric mantle beneath the southern margin of the East European Craton evidenced by heterogeneous peridotitic xenoliths from Scania, S Sweden. *Contributions to Mineralogy and Petrology*.
 
 ### 2026
 
-23. Muñoz-Alfaro, J., König, S., Marchesi, S., **Tilhac, R.**, Varas-Reus, M.I., Padrón-Navarta, J.A., López Sánchez-Vizcaíno V., Schoenberg, R. Garrido, C.J. Selenium isotope constraints on sediment–oceanic crust interaction during slab deserpentinization. *Geochemica et Cosmochimica Acta*. [DOI](https://doi.org/10.1016/j.gca.2026.07.049)
+24. König, S., Varas-Reus, M.I., **Tilhac, R.**, Garrido, C. J. Selenium isotope constraints on sediment–oceanic crust interaction during slab deserpentinization. 2026. *Science Advances*, 168-179, eaec9625. [DOI](https://doi.org/10.1126/sciadv.aec9625)
+[Link to the PDF]({{ site.github.url }}/articles/Konig_et_al._2026.pdf)
+
+
+23. Muñoz-Alfaro, J., König, S., Marchesi, S., **Tilhac, R.**, Varas-Reus, M.I., Padrón-Navarta, J.A., López Sánchez-Vizcaíno V., Schoenberg, R. Garrido, C.J. Selenium isotope constraints on sediment–oceanic crust interaction during slab deserpentinization. 2026. *Geochemica et Cosmochimica Acta*, **430**, 168-179. [DOI](https://doi.org/10.1016/j.gca.2026.07.049)
 [Link to the PDF]({{ site.github.url }}/articles/Muñoz-Alfaro_et_al._2026.pdf)
 
 ### 2025
