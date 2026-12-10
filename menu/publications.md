@@ -31,8 +31,7 @@ My scientific productions include 24 peer-review articles and > 30 contributions
 
 ### Under review
 
-26. Matsuyama, K., Harigane, Y., **Tilhac, R.**, Ildefonse, B., Michibayashi, K. Heterogeneous melt depletion and reactive melt transport
-in the Horoman peridotite complex, Japan. *Journal of Petrology*.
+26. Matsuyama, K., Harigane, Y., **Tilhac, R.**, Ildefonse, B., Michibayashi, K. Heterogeneous melt depletion and reactive melt transport in the Horoman peridotite complex, Japan. *Journal of Petrology*.
 
 25. Mikrut, J., Matusiak-Małek, M., Puziewicz, J., Aulbach, S., Ntaflos, T., Grégoire, M., Johansson, L., Kukuła, A., Buczko, D., **Tilhac, R.** Complex evolution of lithospheric mantle beneath the southern margin of the East European Craton evidenced by heterogeneous peridotitic xenoliths from Scania, S Sweden. *Contributions to Mineralogy and Petrology*.
 
