@@ -44,7 +44,7 @@ This is the line of research I am currently initiating, combining geochemical an
 
 Related publications:
 - [Borisova & Tilhac, 2021 — Derivation of Hawaiian rejuvenated magmas from deep carbonated mantle sources: A review of experimental and natural constraints](https://doi.org/10.1016/j.earscirev.2021.103819).
-- König *et al.*. — Selenium isotope constraints on sediment–oceanic crust interaction during slab deserpentinization (under review)
+- [König *et al.*. 2026 — Selenium isotope constraints on sediment–oceanic crust interaction during slab deserpentinization](https://doi.org/10.1126/sciadv.aec9625).
 
 ### 2. Melt–rock interaction in the deep oceanic lithosphere {#melt-rock-interaction}
 
@@ -60,7 +60,7 @@ My ongoing research investigates how these processes influence geochemical signa
 A related research direction focuses on [kinetic fractionation]({{ site.github.url }}/resources#percolation-diffusion) during melt–rock interaction and its implications for interpreting geochemical signatures. In particular, I demonstrated that kinetic fractionation of europium can generate anomalies traditionally attributed to the involvement of plagioclase, highlighting how disequilibrium processes can produce signatures that are not uniquely diagnostic of mineral assemblages ([Tilhac *et al.*, 2023](https://doi.org/10.1038/s41467-023-36753-0)).
 
 Related publications:
-
+- Matsuyama *et al.* — Heterogeneous melt depletion and reactive melt transport in the Horoman peridotite complex, Japan. (under review).
 - [Oliveira, Afonso & Tilhac, 2020 — A disequilibrium reactive transport model for mantle magmatism](https://doi.org/10.1093/petrology/egaa067).
 - [Henry *et al.*, 2021 — The microstructure of layered ultramafic cumulates: Case study of the Bear Creek intrusion, Trinity ophiolite, California, USA](https://doi.org/10.1016/j.lithos.2021.106047).
 - [Ceuleneer *et al.*, 2022 — A Rosetta stone linking melt trajectories in the mantle to the stress field and lithological heterogeneities (Trinity ophiolite, California)](https://doi.org/10.1130/G50083.1).
